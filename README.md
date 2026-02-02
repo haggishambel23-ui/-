@@ -1,5 +1,7 @@
 # -
 
+[![Validate extracted JSON](https://github.com/haggishambel23-ui/-/actions/workflows/validate-extracted-json.yml/badge.svg)](https://github.com/haggishambel23-ui/-/actions/workflows/validate-extracted-json.yml)
+
 ---
 
 ## scripts/extract_fields.py 🔧
